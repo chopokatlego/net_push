@@ -1,0 +1,17 @@
+devices:
+  R1:
+    os: ios
+    platform: router
+    type: router
+    credentials:
+      default:
+        username: admin
+        password: admin123
+    connections:
+      defaults:
+        class: unicon.Unicon
+      ssh:
+        protocol: ssh
+        ip: 192.168.161.135    # ← your C7200 IP
+        port: 22
+        ssh_options: "-o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o Ciphers=aes128-cbc,aes192-cbc,aes256-cbc,3des-cbc -o KexAlgorithms=diffie-hellman-group1-sha1,diffie-hellman-group14-sha1 -o HostKeyAlgorithms=ssh-rsa"
